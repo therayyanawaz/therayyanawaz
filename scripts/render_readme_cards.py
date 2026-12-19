@@ -326,6 +326,8 @@ REPO_W, REPO_H = 880 / 3 - 8, 176
 def repo_card(i, name, desc, lang, color, stars):
     delay = 4.6 + i * 0.12
     meta = f"{lang}  \u00b7  \u2605 {stars}" if stars else f"{lang}  \u00b7  open source"
+    if name == "DiodeWatch" and not stars:
+        meta = lang
     body = f"""
 <rect width="{REPO_W}" height="{REPO_H}" rx="14" fill="{PAPER}"/>
 <g class="r" {d(delay)}>
@@ -446,7 +448,7 @@ def load_data():
 REPO_STYLE = {
     "Crawl-Job": ("TypeScript", TECH),
     "VulnScanner": ("Python", STUDIO),
-    "reciprocity": ("JavaScript", LEARN),
+    "DiodeWatch": ("Python", LEARN),
 }
 
 

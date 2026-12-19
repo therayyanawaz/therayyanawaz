@@ -24,13 +24,13 @@ OUT = ROOT / "data" / "contributions.json"
 USER = os.environ.get("GH_PROFILE_USER", "therayyanawaz")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN") or ""
 
-FEATURED = ["Crawl-Job", "VulnScanner", "reciprocity", "AWSMnotes"]
+FEATURED = ["Crawl-Job", "VulnScanner", "DiodeWatch", "AWSMnotes"]
 
 # One short line per card, written to match the site rather than the terse repo field.
 BLURBS = {
     "Crawl-Job": "TypeScript job crawler with API, RSS, HTTP and Playwright sources, dedupe and Postgres storage.",
     "VulnScanner": "Local-first vulnerability toolkit: NVD, KEV and EPSS sync, lockfile scans and CI policy gates.",
-    "reciprocity": "Browser userscript that finds the Instagram accounts that don't follow you back.",
+    "DiodeWatch": "Defensive network monitoring that turns flow records into evidence-backed alerts.",
     "AWSMnotes": "Community security-testing notes: pentest methods, attack vectors and practical research.",
 }
 

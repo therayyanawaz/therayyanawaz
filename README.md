@@ -8,7 +8,7 @@
 <img src="./cards/activity.svg" width="100%" alt="Contributions in the last 12 months, by month, with streak and busiest day" /><br>
 <a href="https://github.com/therayyanawaz/Crawl-Job"><img src="./cards/build.svg" width="33.333%" alt="BUILD: 40 repos" /></a><a href="https://github.com/therayyanawaz/VulnScanner"><img src="./cards/brand.svg" width="33.333%" alt="SECURITY: 1 toolkit" /></a><a href="https://therayyanawaz.co.in"><img src="./cards/learn.svg" width="33.333%" alt="AUTOMATION: Daily runs" /></a><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-coding-dark.svg" /><img src="./cards/title-coding-light.svg" width="100%" alt="What I'm coding" /></picture><br>
-<a href="https://github.com/therayyanawaz/Crawl-Job"><img src="./cards/repo-Crawl-Job.svg" width="33.333%" alt="Crawl-Job" /></a><a href="https://github.com/therayyanawaz/VulnScanner"><img src="./cards/repo-VulnScanner.svg" width="33.333%" alt="VulnScanner" /></a><a href="https://github.com/therayyanawaz/reciprocity"><img src="./cards/repo-reciprocity.svg" width="33.333%" alt="reciprocity" /></a>
+<a href="https://github.com/therayyanawaz/Crawl-Job"><img src="./cards/repo-Crawl-Job.svg" width="33.333%" alt="Crawl-Job" /></a><a href="https://github.com/therayyanawaz/VulnScanner"><img src="./cards/repo-VulnScanner.svg" width="33.333%" alt="VulnScanner" /></a><a href="https://github.com/therayyanawaz/DiodeWatch"><img src="./cards/repo-DiodeWatch.svg" width="33.333%" alt="DiodeWatch" /></a>
 </div>
 
 <p align="center">
