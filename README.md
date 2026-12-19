@@ -12,5 +12,16 @@
 </div>
 
 <p align="center">
+Final-year B.Tech CSE student at Lovely Professional University, graduating in <strong>June 2027</strong>.<br>
+I build backend systems and defensive security tools. Open to graduate roles in India.
+</p>
+
+<p align="center">
+<strong><a href="https://github.com/therayyanawaz/DiodeWatch">DiodeWatch</a></strong> (team project): fixed alert replay when a second run reused the previous evidence store. <a href="https://github.com/therayyanawaz/DiodeWatch/commit/8ac2dbafbb0b0e4de674c34fd45c6e695d008757">Fix and regression test</a>.<br>
+<strong><a href="https://github.com/therayyanawaz/Crawl-Job">Crawl-Job</a></strong>: normalizes and deduplicates job feeds before writing them to PostgreSQL.<br>
+<strong><a href="https://github.com/therayyanawaz/VulnScanner">VulnScanner</a></strong>: scans Python and npm lockfiles and evaluates findings against CI policies.
+</p>
+
+<p align="center">
 <a href="https://therayyanawaz.co.in">therayyanawaz.co.in</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/therayyanawaz">linkedin</a> &nbsp;/&nbsp; <a href="https://instagram.com/therayyanawaz">instagram</a> &nbsp;/&nbsp; <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=therayyanawaz@gmail.com">email</a>
 </p>
